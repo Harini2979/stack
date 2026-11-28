@@ -1,8 +1,5 @@
-
-       
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +7,7 @@
     <title>Asha Rao | AI/ML Developer</title>
 
     <style>
-
-        /* General CSS */
+        /* Basic styling */
         * {
             margin: 0;
             padding: 0;
@@ -20,80 +16,127 @@
 
         body {
             font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            color: #333;
-            line-height: 1.6;
+            background: linear-gradient(135deg, #dbeafe, #f3e8ff, #fce7f3);
+            color: #1e293b;
+            line-height: 1.7;
         }
 
         /* Header */
         header {
-            background-color: #243b55;
-            color: white;
             text-align: center;
-            padding: 40px;
+            padding: 60px 20px;
+            color: white;
+            background: linear-gradient(135deg, #7c3aed, #2563eb, #06b6d4);
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 8px 25px #6366f155;
         }
 
         header h1 {
-            font-size: 36px;
+            font-size: 45px;
             margin-bottom: 10px;
         }
 
         header p {
             font-size: 18px;
+            color: #e0f2fe;
         }
 
-        /* Main */
+        /* Main content */
         main {
-            max-width: 800px;
-            margin: 30px auto;
-            padding: 20px;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
-        /* Sections */
+        /* Section cards */
         section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 20px;
+            border-left: 6px solid #8b5cf6;
+            box-shadow: 0 8px 20px #64748b20;
+            transition: 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px #8b5cf640;
         }
 
         section h2 {
-            color: #243b55;
+            color: #7c3aed;
+            font-size: 26px;
             margin-bottom: 15px;
-            border-bottom: 2px solid #243b55;
+            border-bottom: 2px solid #ddd6fe;
             padding-bottom: 8px;
+        }
+
+        section p {
+            color: #475569;
+            font-size: 16px;
         }
 
         /* Skills */
         ul {
-            padding-left: 25px;
+            list-style: none;
         }
 
-        li {
-            margin-bottom: 8px;
-        }
-
-        /* GitHub Link */
-        a {
-            color: #0077cc;
-            text-decoration: none;
+        ul li {
+            background: linear-gradient(90deg, #ede9fe, #dbeafe);
+            color: #4338ca;
+            padding: 12px 18px;
+            margin: 10px 0;
+            border-radius: 12px;
+            border-left: 4px solid #8b5cf6;
             font-weight: bold;
         }
 
+        /* GitHub button */
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background: linear-gradient(135deg, #7c3aed, #2563eb);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
         a:hover {
-            color: #243b55;
-            text-decoration: underline;
+            background: linear-gradient(135deg, #db2777, #9333ea);
+            transform: scale(1.05);
         }
 
         /* Footer */
         footer {
-            background-color: #243b55;
-            color: white;
             text-align: center;
-            padding: 15px;
+            padding: 25px;
+            background: #1e1b4b;
+            color: #c4b5fd;
+            margin-top: 40px;
         }
 
+        /* Mobile design */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            header p {
+                font-size: 15px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            section h2 {
+                font-size: 22px;
+            }
+        }
     </style>
 </head>
 
@@ -107,7 +150,7 @@
     <main>
 
         <section>
-            <h2>About me</h2>
+            <h2>About Me</h2>
             <p>
                 I build machine learning models and I'm learning
                 to ship them as web apps.
@@ -118,22 +161,29 @@
             <h2>Skills</h2>
             <ul>
                 <li>Python, pandas, scikit-learn</li>
-                <li>HTML (since today!)</li>
+                <li>HTML, CSS and JavaScript</li>
+                <li>Machine Learning and Artificial Intelligence</li>
             </ul>
         </section>
 
         <section>
             <h2>Projects</h2>
-            <a href="https://github.com/yourusername"
-               target="_blank">
-                My GitHub
+            <p>
+                I am working on innovative AI and machine learning
+                projects to solve real-world problems.
+            </p>
+
+            <a href="https://drive.google.com/file/d/1AzWVxUF86-K-t2VfWJKum3j_pcfLJYSW/view?usp=sharing"
+               target="_blank"
+               rel="noopener noreferrer">
+                Resume
             </a>
         </section>
 
     </main>
 
     <footer>
-        © 2026 Asha Rao
+        <p>© 2026 Asha Rao | AI/ML Developer</p>
     </footer>
 
 </body>
